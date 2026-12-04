@@ -7,4 +7,5 @@ Local-first agentic AI infrastructure, hybrid supervisor-worker orchestration, a
 - **Full Bore Automation Infrastructure & Telemetry** (FullBoreAuto/full-bore-automation) — local-first AI workflows and automation patterns.
 
 ### Connect
-- **LinkedIn:** Nate Coffee (Gillette, WY)
+- **LinkedIn:** [Nate Coffee — Full Bore Services](https://www.linkedin.com/in/nate-coffee-b1a36a358/) (Gillette, WY)
+
